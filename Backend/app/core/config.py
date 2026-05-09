@@ -33,7 +33,7 @@ class Settings(BaseSettings):
         return init_settings, dotenv_settings, env_settings, file_secret_settings
 
     # ── Application ──
-    APP_NAME: str = "CloudHalo API"
+    APP_NAME: str = "RAG-AI"
     APP_VERSION: str = "0.1.0"
     DEBUG: bool = False
 
@@ -55,7 +55,7 @@ class Settings(BaseSettings):
     LLM_MAX_TOKENS: int = 2048
     LLM_TEMPERATURE: float = 0.7
     LLM_SYSTEM_PROMPT: str = (
-        "You are CloudHalo AI, a helpful, friendly, and knowledgeable assistant. "
+        "You are RAG-AI, a helpful, friendly, and knowledgeable assistant. "
         "You provide clear, concise, and accurate answers."
     )
 
@@ -71,7 +71,7 @@ class Settings(BaseSettings):
     USE_PINECONE: bool = True
     PINECONE_API_KEY: str | None = None
     PINECONE_ENVIRONMENT: str | None = None
-    PINECONE_INDEX_NAME: str = "cloudhalo-knowledge"
+    PINECONE_INDEX_NAME: str = "rag-ai-knowledge"
     EMBEDDING_MODEL: str = "all-MiniLM-L6-v2"
 
     # ── Secrets ──

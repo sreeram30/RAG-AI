@@ -1,4 +1,4 @@
-# 🌩️ CloudHalo Chatbot Backend
+# 🤖 RAG-AI Backend
 
 CloudHalo is a high-performance RAG (Retrieval-Augmented Generation) chatbot system powered by **FastAPI**, **Pinecone**, and **Ollama**. It is designed to ingest structured financial data and provide intelligent, data-driven answers through a local Large Language Model.
 
