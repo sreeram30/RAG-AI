@@ -1,0 +1,29 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.1
+pydantic-settings==2.8.1
+python-dotenv==1.1.0
+python-multipart==0.0.20
+httpx==0.28.1
+ollama
+llama-cpp-python
+sse-starlette==2.3.3
+
+# RAG & Vector DB
+pinecone==3.0.1
+sentence-transformers==2.2.2
+numpy
+
+pytest
+pytest-asyncio
+pytest-mock
+
+# PyTorch training dependencies
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.10.0
+accelerate>=0.20.0
+peft>=0.4.0
+bitsandbytes>=0.41.0
+scipy
+wandb  # optional, for logging
